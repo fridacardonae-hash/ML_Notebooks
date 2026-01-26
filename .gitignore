@@ -38,6 +38,7 @@ checkpoints/
 *.ckpt 
 *.tflite
 *.onnx
+*.pkl
 
 logs/
 mlruns/
